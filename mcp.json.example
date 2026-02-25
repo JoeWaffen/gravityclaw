@@ -1,0 +1,9 @@
+{
+  "servers": {
+    "example-filesystem": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-filesystem", "C:/Users/your-username/Documents"],
+      "env": {}
+    }
+  }
+}
